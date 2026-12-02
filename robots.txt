@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestdigitalmarketinginstituteinkottakkal.com/sitemap.xml
